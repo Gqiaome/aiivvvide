@@ -1,0 +1,187 @@
+TERMS OF SERVICE FOR AI VIDEO
+
+Last updated: December 9, 2026
+
+These Terms of Service (the "Terms") govern your access to and use of the AI Video iOS application and the related services (together, the "Service"), provided by the developer of AI Video ("we", "us" or "our"). By downloading, installing or using AI Video, you agree to be bound by these Terms and our Privacy Policy. If you do not agree, please do not use the Service.
+
+1. Description of the Service
+
+AI Video allows you to create videos and images from text prompts and from images, videos, audio or documents that you choose to upload, using third-party artificial intelligence models. The Service includes a guest account, a credits system, in-app purchases and subscriptions, and a gallery of your generated results.
+
+You must be at least 13 years old (or the equivalent minimum age in your country) to use the Service. If you are between 13 and the age of majority in your jurisdiction, you must have the permission of a parent or legal guardian.
+
+2. Your Account
+
+- The Service uses a guest account. When you first open the app, we generate a unique user ID for your device and link it to a random device identifier. You do not need to provide an email address or password.
+
+- Your account and its credits are tied to your device identifier. If you delete the app, reset your device or lose access to your device identifier, you may lose access to your account, credits and history. Keeping a record of your user ID (Me → Copy) helps us assist you in case of problems.
+
+- You are responsible for keeping your device and your user ID secure. Please contact us immediately if you suspect unauthorized use of your account.
+
+- You may delete your account at any time in the app (Me → Delete Account). Deletion is permanent and removes your credits, prompts, uploaded media and generation history. Refunds are not given for unused credits upon deletion, except as required by applicable law.
+
+3. Credits, Subscriptions and Purchases
+
+3.1 Credits
+
+Some features of the Service require credits, which consist of gems and coins. Each generation consumes the number of credits displayed before you confirm the generation. Credits are deducted when a generation task is created.
+
+Credits have no monetary value, are non-transferable, cannot be exchanged for cash and may not be sold or transferred to another account. Gems are consumed before coins when both are available and the cost can be covered by one of them.
+
+3.2 Subscriptions
+
+The Service offers auto-renewing subscriptions (for example Basic, Lite, Pro and Plus). Each subscription provides the benefits described in the app for the duration of the subscription period (weekly or monthly).
+
+- Payment is charged to your Apple ID when you confirm the purchase.
+
+- The subscription renews automatically at the end of each period unless you cancel it at least 24 hours before the end of the current period.
+
+- Your Apple ID account is charged for renewal within 24 hours before the end of the current period.
+
+- You can manage or cancel your subscriptions at any time in your Apple ID settings (Settings → Apple ID → Subscriptions). Cancelling stops the subscription at the end of the current billing period. The current period is not refunded, except as required by applicable law.
+
+- Prices are displayed in the app and may vary by country or region and may be changed by us. Any price change applies to future billing periods.
+
+- If a subscription includes a free trial, it converts into a paid subscription at the end of the trial unless you cancel at least 24 hours before the trial ends.
+
+- Benefits granted by a subscription, such as credits, may be forfeited or lost according to the terms displayed in the app if the subscription is cancelled or expires.
+
+3.3 One-Time Purchases
+
+Coin packs are one-time purchases. Payment is charged to your Apple ID when you confirm the purchase, and the coins are added to your account once the purchase is confirmed. One-time purchases do not renew.
+
+3.4 General Payment Terms
+
+- All payments are processed by Apple through the App Store. We do not have access to your payment details.
+
+- All purchases are final and non-refundable, except where a refund is required by applicable law or granted by Apple under its App Store refund policy. Refund requests must be made to Apple.
+
+- We may change, suspend or discontinue credits, subscriptions or coin packs, or their benefits, at any time, subject to the rights you have already purchased.
+
+- If we grant free credits (for example for signing up, promotions or compensation), we may remove or expire them, and they have no cash value.
+
+4. Your Content
+
+4.1 Your Rights
+
+You retain all rights that you hold in the prompts, images, videos, audio and documents that you upload to the Service ("Your Content"). You are responsible for Your Content and for making sure you have all rights, permissions and consents needed to use it with the Service.
+
+4.2 License to Us
+
+You grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, transmit, process and display Your Content solely to the extent necessary to operate the Service, to provide it to the AI model providers needed to generate your results, and to comply with legal obligations. This license ends when you delete Your Content or your account, except for copies kept in backups for a limited period.
+
+4.3 Generated Results
+
+Subject to your compliance with these Terms, we assign to you all rights that we may hold in the videos and images generated from Your Content through your use of the Service ("Generated Results"). Because Generated Results are produced by artificial intelligence, the availability of copyright and other legal protection for them varies by country, and we do not guarantee that Generated Results are protected or that they do not infringe the rights of third parties.
+
+You may use Generated Results for personal and commercial purposes, provided that such use complies with these Terms and applicable law.
+
+5. Acceptable Use
+
+You agree not to use the Service to:
+
+- create, upload or share content that is illegal, defamatory, harassing, hateful, threatening or that violates the rights of others;
+
+- create sexual content involving minors, or any content that sexualizes or exploits children;
+
+- create content depicting real people in a misleading, deceptive or harmful way, including "deepfakes", without their consent;
+
+- infringe intellectual property rights, including generating content that reproduces copyrighted characters, logos, brands or works without authorization;
+
+- upload content that you do not have the right to use, or that contains personal information of others without their consent;
+
+- generate content related to weapons, illegal drugs, violence, terrorism or other harmful activities;
+
+- stalk, threaten or otherwise harass any person, or collect information about them without consent;
+
+- reverse engineer, decompile or disassemble the Service, or attempt to access it through automated means, except as permitted by applicable law;
+
+- bypass or interfere with the credits system, make fraudulent purchases or abuse refunds;
+
+- resell, sublicense or provide the Service to third parties as a service;
+
+- use the Service in any way that could damage, disable or impair it.
+
+We may suspend or terminate your access to the Service, remove content and withhold credits if you violate these rules, and we may report illegal activity to the relevant authorities.
+
+6. Content Moderation
+
+We may review, filter or block prompts and content to enforce these Terms. You can report any generated content that you find objectionable by using the report function in the app. Reported content is reviewed and removed where it violates these Terms.
+
+7. Intellectual Property
+
+The Service, including its software, design, text, graphics and trademarks, is owned by us or our licensors and is protected by intellectual property laws. These Terms do not grant you any rights to the Service except to use it in accordance with these Terms. All trademarks of third parties that may appear in the Service belong to their respective owners.
+
+8. Third-Party Services
+
+The Service relies on third-party AI model providers, cloud hosting providers, RevenueCat for subscription management, and Apple for payments. We are not responsible for the acts or omissions of third parties. Your use of Apple services is also subject to Apple's terms and conditions.
+
+9. Disclaimers
+
+The Service is provided "as is" and "as available". To the maximum extent permitted by law, we disclaim all warranties, express or implied, including warranties of merchantability, fitness for a particular purpose and non-infringement. We do not guarantee that the Service will be uninterrupted, error-free, secure or that generated results will meet your expectations or be accurate, complete or unique. AI-generated content may be inaccurate, and you should not rely on it as factual information.
+
+10. Limitation of Liability
+
+To the maximum extent permitted by applicable law, we and our directors, employees, partners and agents shall not be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of profits, revenue, data, goodwill or other intangible losses, arising from your use of the Service, even if we have been advised of the possibility of such damages. Our total liability for all claims arising out of or relating to the Service shall not exceed the greater of (a) the amount you paid us through the Service in the twelve (12) months preceding the event giving rise to the claim, or (b) fifty US dollars (USD 50).
+
+Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law, including liability for death or personal injury caused by negligence, for fraud, or for any other liability that cannot be limited by law.
+
+11. Indemnification
+
+You agree to indemnify and hold us harmless from any claims, losses, liabilities, damages and expenses (including reasonable legal fees) arising from Your Content, your use of the Service in violation of these Terms or applicable law, or your infringement of the rights of any third party.
+
+12. Termination
+
+We may terminate or suspend your access to the Service at any time, with or without notice, if you violate these Terms, if required by law, or if we decide to discontinue the Service. You may stop using the Service and delete your account at any time. Sections that by their nature should survive termination, including Sections on credits already purchased, Your Content, disclaimers, limitation of liability and indemnification, will continue to apply.
+
+If we discontinue the Service, we will give you reasonable prior notice in the app where possible.
+
+13. Changes to These Terms
+
+We may update these Terms from time to time. When we do, we will revise the "Last updated" date at the top of this page. If the changes are significant, we will notify you in the app before they take effect. Your continued use of the Service after the effective date means that you accept the updated Terms.
+
+14. Apple-Specific Terms
+
+The following terms apply to your use of the Service on Apple iOS devices, in addition to the rest of these Terms:
+
+- You acknowledge that these Terms are concluded between you and us only, not with Apple, and that Apple is not responsible for the Service or its content.
+
+- Your license to use the Service is limited to a non-transferable license to use it on Apple-branded devices that you own or control, in accordance with the usage rules of the App Store Terms of Service.
+
+- Apple has no obligation to provide maintenance or support for the Service.
+
+- Apple is not responsible for any product warranties, claims or other claims arising from the Service, including claims for defective or misdescribed products, failure to conform to legal or regulatory requirements, or intellectual property infringement. In the event of a claim of infringement of third-party intellectual property rights, Apple is not responsible for the investigation, defence, settlement or discharge of such a claim.
+
+- If the Service fails to conform to any applicable warranty, you may notify Apple and Apple will refund the purchase price to you, if any. To the maximum extent permitted by law, Apple has no other warranty obligation with respect to the Service.
+
+- Apple and its subsidiaries are third-party beneficiaries of these Terms and, upon your acceptance, have the right to enforce these Terms against you.
+
+- You represent that you are not located in a country subject to a U.S. Government embargo or designated as a "terrorist supporting" country, and that you are not listed on any U.S. Government list of prohibited or restricted parties.
+
+- You must also comply with any applicable third-party terms when using the Service.
+
+15. Governing Law
+
+These Terms are governed by the laws of the country or state in which the developer is established, excluding its conflict of law rules, and without prejudice to the mandatory consumer protection laws of your country of residence. If you are a consumer residing in the European Union, the United Kingdom or another jurisdiction that grants you mandatory rights, you will benefit from any mandatory provisions of the law of your country of residence.
+
+16. General Provisions
+
+- If any provision of these Terms is found to be invalid or unenforceable, it will be modified to the minimum extent necessary to make it enforceable, and the remaining provisions will remain in full force.
+
+- Our failure to enforce any right or provision of these Terms will not be considered a waiver of that right or provision.
+
+- These Terms, together with the Privacy Policy and any additional terms presented in the app, constitute the entire agreement between you and us regarding the Service.
+
+- You may not assign or transfer these Terms. We may assign them to an affiliate or in connection with a merger or acquisition.
+
+17. Contact Us
+
+If you have any questions about these Terms, please contact us.
+
+- Product: AI Video
+
+- Developer / Legal entity: [Your company or developer name]
+
+- Email: [Contact email]
+
+- Address: [Business or mailing address]
